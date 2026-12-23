@@ -1,3 +1,20 @@
+# Cube AI 文档
+
+本仓库基于 [New API v1 文档](https://github.com/QuantumNous/new-api-docs-v1)。你可以从[中文文档](content/docs/zh/)查阅通用功能，或按下表查看 Cube 部署中的差异。
+
+| 你要做什么 | 从这里开始 |
+| --- | --- |
+| 部署网关 | [安装指南](content/docs/zh/installation/) · [Cube AI 配置说明](https://github.com/adm-cube-infra/AI/blob/main/docs/cube-config.md) · [YAML 示例](https://github.com/adm-cube-infra/AI/blob/main/config.example.yaml) |
+| 通过 Cube ID 登录 | 在 [Cube Portal](https://github.com/adm-cube-infra/Portal) 分配 AI 应用权限，再从个人中心进入控制台。[Cube SSO](https://github.com/adm-cube-infra/SSO) 提供统一认证。 |
+| 调用模型 | [API 参考](content/docs/zh/api/) · [OpenAPI 定义](openapi/) |
+| 开发插件 | [插件文档](content/docs/zh/plugins/) |
+
+Cube 的示例配置将每名用户的 `/v1/` 模型调用额度设为每分钟 600 次。同一用户的多个 API 密钥共享额度。实际限制以网关管理员保存的设置为准。
+
+下方的开发命令用于运行文档站。部署网关请使用 [Cube AI 主仓库](https://github.com/adm-cube-infra/AI)。
+
+---
+
 # new-api-docs-v1
 
 A Next.js documentation site for New API.
