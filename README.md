@@ -4,7 +4,7 @@
 
 | 你要做什么 | 从这里开始 |
 | --- | --- |
-| 部署网关 | [Cube Toolkit 业务机指南](https://github.com/adm-cube-infra/Toolkit/blob/main/docs/ai.md) · [上游安装指南](content/docs/zh/installation/) · [Cube AI 配置说明](https://github.com/adm-cube-infra/AI/blob/main/docs/cube-config.md) · [YAML 示例](https://github.com/adm-cube-infra/AI/blob/main/config.example.yaml) |
+| 部署网关 | [应用部署指南](https://github.com/adm-cube-infra/AI/blob/main/Deploy.md) · [上游安装指南](content/docs/zh/installation/) · [Cube AI 配置说明](https://github.com/adm-cube-infra/AI/blob/main/docs/cube-config.md) · [YAML 示例](https://github.com/adm-cube-infra/AI/blob/main/config.example.yaml) |
 | 通过 Cube ID 登录 | 在 [Cube Portal](https://github.com/adm-cube-infra/Portal) 分配 AI 应用权限，再从个人中心进入控制台。[Cube SSO](https://github.com/adm-cube-infra/SSO) 提供统一认证。 |
 | 调用模型 | [API 参考](content/docs/zh/api/) · [OpenAPI 定义](openapi/) |
 | 开发插件 | [插件文档](content/docs/zh/plugins/) |
